@@ -1,4 +1,4 @@
-# Case studies
+# claude-code-hooks-rag-case-studies
 
 Three engineering write-ups about running AI coding agents at scale. Each one starts with a failure mode, shows the design that addressed it, and keeps the numbers from the logs, including the parts that broke.
 
